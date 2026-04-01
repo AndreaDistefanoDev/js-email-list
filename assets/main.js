@@ -1,9 +1,9 @@
-const apiEndpoint ="https://flynn.boolean.careers/exercises/api/random/mail"
-const ulEl= document.querySelector('ul')
-const btnEl= document.querySelector('button')
+const apiEndpoint = "https://flynn.boolean.careers/exercises/api/random/mail"
+const ulEl = document.querySelector('ul')
+const btnEl = document.querySelector('button')
 
 
-const emailList=[]
+const emailList = []
 
 createLi()
 /* for (let i = 0; i < 10; i++) {
